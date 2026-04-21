@@ -15,7 +15,7 @@ body {
 
 /* Header & Navigasi */
 /* Selector untuk header sekolah */
-.header-sekolah {
+.header-sekolah-saya {
     background-color: #0c2461; /* Warna latar belakang header */
     color: white; /* Warna teks header */
     padding: 20px; /* Ruang dalam header */
@@ -144,7 +144,7 @@ button:hover {
 }
 
 /* Selector untuk kartu siswa */
-.card-siswa {
+.card-siswasekolah {
     background: #f1f2f6; /* Latar belakang abu terang */
     border: 1px solid #dfe4ea; /* Border tipis */
     border-radius: 6px; /* Sudut melengkung */
