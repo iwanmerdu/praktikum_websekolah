@@ -7,7 +7,7 @@ const formEkskul = document.getElementById('form-ekskul');
 
 // Variabel listPeserta menyimpan referensi ke elemen HTML dengan id 'list-peserta'
 // Ini adalah tempat di mana kita akan menampilkan daftar siswa yang sudah mendaftar
-const listPeserta = document.getElementById('list-peserta');
+const listPeserta = document.getElementById('list-pesertaa');
 
 // Variabel errorMsg menyimpan referensi ke elemen HTML dengan id 'error-msg'
 // Ini adalah elemen paragraf yang akan menampilkan pesan error jika ada kesalahan
@@ -26,10 +26,10 @@ formEkskul.addEventListener('submit', function(event) {
     // document.getElementById('namaSiswa') mencari elemen dengan id 'namaSiswa'
     // .value mengambil nilai yang diketik pengguna
     // .trim() menghapus spasi di awal dan akhir string
-    const nama = document.getElementById('namaSiswa').value.trim();
+    const nama = document.getElementById('namaSiswax').value.trim();
 
     // Sama seperti di atas, mengambil nilai NISN dan melakukan trim
-    const nisn = document.getElementById('nisn').value.trim();
+    const nisn = document.getElementById('no_nisn').value.trim();
 
     // Mengambil nilai dari dropdown select pilihan ekskul
     const ekskul = document.getElementById('pilihanEkskul').value;
